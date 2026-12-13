@@ -2,7 +2,7 @@
 
 # ECU Simulator: Gateway + ECU de Control
 
-## Integranres
+## Integrantes
 Camila
 
 ## Descripción
