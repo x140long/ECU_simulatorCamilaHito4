@@ -1,0 +1,4 @@
+/home/camilaog/misProgramas/ECU_simulatorCamilaHito4/build/CMakeFiles/ecu_core.dir
+/home/camilaog/misProgramas/ECU_simulatorCamilaHito4/build/CMakeFiles/ECUGateway.dir
+/home/camilaog/misProgramas/ECU_simulatorCamilaHito4/build/CMakeFiles/edit_cache.dir
+/home/camilaog/misProgramas/ECU_simulatorCamilaHito4/build/CMakeFiles/rebuild_cache.dir

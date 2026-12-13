@@ -1,0 +1,2 @@
+/usr/bin/ar qc libecu_core.a CMakeFiles/ecu_core.dir/src/sensor.cpp.o CMakeFiles/ecu_core.dir/src/VehicleSimulator.cpp.o CMakeFiles/ecu_core.dir/src/ECUgateway.cpp.o CMakeFiles/ecu_core.dir/src/ECUcontrol.cpp.o CMakeFiles/ecu_core.dir/src/dashboard.cpp.o
+/usr/bin/ranlib libecu_core.a

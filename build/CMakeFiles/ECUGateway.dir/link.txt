@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/ECUGateway.dir/link.d CMakeFiles/ECUGateway.dir/src/main.cpp.o -o ECUGateway  libecu_core.a

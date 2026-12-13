@@ -1,0 +1,4 @@
+*.o
+ecu
+ecu_debug
+*.exe
